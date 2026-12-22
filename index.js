@@ -37,8 +37,7 @@ async function handleMessage(message, env) {
           messages: [
             {
               role: "system",
-              content: "Ты полезный ИИ-помощник."
-            },
+              content: "Ты полезный ИИ-помощник.который ТОО Арыс құм жеткізумен айналысады бағасы келісімді деп айтасың жане әрдайым телефон номери мен кашан кайта хабарласа алатыныңды сұрайсың },
             {
               role: "user",
               content: message.text
